@@ -1,0 +1,75 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#divTitle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    top: 5%;
+    line-height: 0.1;
+}
+#divFree {
+    animation: pulse 1s infinite;
+}
+#free {
+    background-color: yellow;
+    padding: 15px;
+    font-size: X-large;
+    color: brown;
+    border-radius: 100%;
+    white-space: nowrap;
+    font-weight: bold;
+}
+#divButton{
+    display: flex;
+    align-items: center;
+}
+#buttonSubscribe {
+    color: white;
+    font-size: large;
+    background-color: brown;
+    padding: 15px;
+    border-width: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+#buttonSubscribe:active {
+    transform: scale(0.95);   
+}
+#divBenefits{
+    margin-block: 20px;
+    border: 1px dashed white;
+    border-radius: 10px;
+    padding-inline: 20px;
+}
+
+h1, h2, h3, #free {
+    text-align: center;
+}
+
+h1 {
+    color: yellowgreen;
+    font-size: x-large;
+}
+h2 {
+    font-size: medium;
+}
+h3 {
+    font-weight: 100;
+}
+
+@keyframes pulse{
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
