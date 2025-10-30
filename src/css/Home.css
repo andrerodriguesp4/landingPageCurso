@@ -3,6 +3,25 @@
     flex-direction: column;
     align-items: center;
 }
+.buttonSubscribe {
+    color: white;
+    font-size: large;
+    background-color: brown;
+    padding: 15px;
+    border-width: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+.buttonSubscribe:active {
+    transform: scale(0.95);   
+}
+.divFormObjects{
+    display: flex;
+    flex-direction: column;
+    margin-inline: 10px;
+    margin-bottom: 10px;
+}
 #divTitle {
     position: relative;
     display: flex;
@@ -27,24 +46,19 @@
     display: flex;
     align-items: center;
 }
-#buttonSubscribe {
-    color: white;
-    font-size: large;
-    background-color: brown;
-    padding: 15px;
-    border-width: 0;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.1s;
-}
-#buttonSubscribe:active {
-    transform: scale(0.95);   
-}
+
 #divBenefits{
     margin-block: 20px;
     border: 1px dashed white;
     border-radius: 10px;
     padding-inline: 20px;
+}
+#divForm{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px dashed white;
+    border-radius: 10px;
 }
 
 h1, h2, h3, #free {
